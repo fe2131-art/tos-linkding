@@ -1,0 +1,24 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: sissbruecker/linkding:1.47.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      - /Volume1/DockerAppData/__APP_ID__/data:/etc/linkding/data
+    ports:
+      - "18087:9090"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://127.0.0.1:9090/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18087
+    protocol: http

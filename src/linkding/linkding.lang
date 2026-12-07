@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Linkding TOS 7 Docker application.
+# File name MUST be: linkding.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding 是为 TerraMaster NAS 打造的自托管书签管理工具。可保存、标记、搜索和分享链接，界面简洁快速。基于 Linkding 官方 Docker 镜像（MIT 许可证）打包。首次启动后，请按帮助页面的说明创建管理员账号。"
+
+[zh-hk]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding 是為 TerraMaster NAS 打造的自託管書籤管理工具。可保存、標記、搜尋和分享連結，介面簡潔快速。基於 Linkding 官方 Docker 映像（MIT 授權）打包。首次啟動後，請按幫助頁面的說明建立管理員帳號。"
+
+[en-us]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding is a self-hosted bookmark manager for your TerraMaster NAS. Save, tag, search and share links through a fast, minimal interface. Packaged from the official Linkding Docker image (MIT). After the first start, create your administrator account as described on the app's help page."
+
+[ko-kr]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding은 TerraMaster NAS를 위한 자체 호스팅 북마크 관리자입니다. 링크를 저장하고, 태그를 달고, 검색하고, 공유할 수 있으며 인터페이스는 빠르고 간결합니다. 공식 Linkding Docker 이미지(MIT 라이선스)를 기반으로 패키징되었습니다. 첫 실행 후 도움말 페이지의 안내에 따라 관리자 계정을 만드세요."
+
+[ja-jp]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding は TerraMaster NAS 向けのセルフホスト型ブックマーク管理ツールです。リンクの保存・タグ付け・検索・共有ができ、高速でシンプルなインターフェースです。公式 Linkding Docker イメージ（MIT ライセンス）を基にパッケージ化しました。初回起動後、ヘルプページの説明に従って管理者アカウントを作成してください。"
+
+[de-de]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding ist ein selbst gehosteter Lesezeichen-Manager für Ihr TerraMaster NAS. Speichern, taggen, suchen und teilen Sie Links über eine schnelle, minimalistische Oberfläche. Paketiert aus dem offiziellen Linkding-Docker-Image (MIT-Lizenz). Legen Sie nach dem ersten Start Ihr Administratorkonto an, wie auf der Hilfeseite des Apps beschrieben."
+
+[fr-fr]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding est un gestionnaire de favoris auto-hébergé pour votre NAS TerraMaster. Enregistrez, étiquetez, recherchez et partagez vos liens grâce à une interface rapide et minimaliste. Package créé à partir de l'image Docker officielle Linkding (licence MIT). Après le premier démarrage, créez votre compte administrateur comme indiqué sur la page d'aide de l'application."
+
+[it-it]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding è un gestore di segnalibri self-hosted per il tuo NAS TerraMaster. Salva, etichetta, cerca e condividi i link con un'interfaccia rapida e minimale. Pacchetto basato sull'immagine Docker ufficiale di Linkding (licenza MIT). Dopo il primo avvio, crea il tuo account amministratore come descritto nella pagina di aiuto dell'app."
+
+[es-es]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding es un gestor de marcadores autohospedado para tu NAS TerraMaster. Guarda, etiqueta, busca y comparte enlaces con una interfaz rápida y minimalista. Empaquetado desde la imagen Docker oficial de Linkding (licencia MIT). Tras el primer inicio, crea tu cuenta de administrador como se describe en la página de ayuda de la aplicación."
+
+[hu-hu]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "A Linkding egy önkiszolgáló könyvjelzőkezelő TerraMaster NAS eszközökhöz. Mentse, címkézze, keresse és ossza meg hivatkozásait gyors, letisztult felületen. A hivatalos Linkding Docker-kép (MIT licenc) alapján csomagolva. Az első indítás után hozza létre rendszergazdai fiókját az alkalmazás súgójában leírtak szerint."
+
+[pl-pl]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding to samodzielnie hostowany menedżer zakładek dla Twojego NAS TerraMaster. Zapisuj, oznaczaj, wyszukuj i udostępniaj linki w szybkim, minimalistycznym interfejsie. Spakowano na podstawie oficjalnego obrazu Docker Linkding (licencja MIT). Po pierwszym uruchomieniu utwórz konto administratora zgodnie z opisem na stronie pomocy aplikacji."
+
+[tr-tr]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding, TerraMaster NAS'ınız için kendi kendine barındırılan bir yer işareti yöneticisidir. Bağlantıları hızlı ve sade bir arayüzle kaydedin, etiketleyin, arayın ve paylaşın. Resmi Linkding Docker görüntüsünden (MIT lisansı) paketlenmiştir. İlk çalıştırmadan sonra yönetici hesabınızı uygulamanın yardım sayfasında anlatıldığı gibi oluşturun."
+
+[ru-ru]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding — это автономный менеджер закладок для вашего NAS TerraMaster. Сохраняйте, помечайте, ищите и делитесь ссылками через быстрый минималистичный интерфейс. Пакет собран из официального Docker-образа Linkding (лицензия MIT). После первого запуска создайте учётную запись администратора, как описано на странице справки приложения."
+
+[pt-pt]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "O Linkding é um gestor de marcadores autoalojado para o seu NAS TerraMaster. Guarde, etiquete, pesquise e partilhe ligações numa interface rápida e minimalista. Empacotado a partir da imagem Docker oficial do Linkding (licença MIT). Após o primeiro arranque, crie a sua conta de administrador conforme descrito na página de ajuda da aplicação."
+
+[cs-cz]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding is a self-hosted bookmark manager for your TerraMaster NAS. Save, tag, search and share links through a fast, minimal interface. Packaged from the official Linkding Docker image (MIT). After the first start, create your administrator account as described on the app's help page."
+
+[da-dk]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding is a self-hosted bookmark manager for your TerraMaster NAS. Save, tag, search and share links through a fast, minimal interface. Packaged from the official Linkding Docker image (MIT). After the first start, create your administrator account as described on the app's help page."
+
+[nl-nl]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding is a self-hosted bookmark manager for your TerraMaster NAS. Save, tag, search and share links through a fast, minimal interface. Packaged from the official Linkding Docker image (MIT). After the first start, create your administrator account as described on the app's help page."
+
+[nb-no]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding is a self-hosted bookmark manager for your TerraMaster NAS. Save, tag, search and share links through a fast, minimal interface. Packaged from the official Linkding Docker image (MIT). After the first start, create your administrator account as described on the app's help page."
+
+[sv-se]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding is a self-hosted bookmark manager for your TerraMaster NAS. Save, tag, search and share links through a fast, minimal interface. Packaged from the official Linkding Docker image (MIT). After the first start, create your administrator account as described on the app's help page."
+
+[el-gr]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding is a self-hosted bookmark manager for your TerraMaster NAS. Save, tag, search and share links through a fast, minimal interface. Packaged from the official Linkding Docker image (MIT). After the first start, create your administrator account as described on the app's help page."
+
+[ro-ro]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding is a self-hosted bookmark manager for your TerraMaster NAS. Save, tag, search and share links through a fast, minimal interface. Packaged from the official Linkding Docker image (MIT). After the first start, create your administrator account as described on the app's help page."
+
+[th-th]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding is a self-hosted bookmark manager for your TerraMaster NAS. Save, tag, search and share links through a fast, minimal interface. Packaged from the official Linkding Docker image (MIT). After the first start, create your administrator account as described on the app's help page."
+
+[vi-vn]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding is a self-hosted bookmark manager for your TerraMaster NAS. Save, tag, search and share links through a fast, minimal interface. Packaged from the official Linkding Docker image (MIT). After the first start, create your administrator account as described on the app's help page."
+
+[id-id]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding is a self-hosted bookmark manager for your TerraMaster NAS. Save, tag, search and share links through a fast, minimal interface. Packaged from the official Linkding Docker image (MIT). After the first start, create your administrator account as described on the app's help page."
+
+[ar-sa]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding is a self-hosted bookmark manager for your TerraMaster NAS. Save, tag, search and share links through a fast, minimal interface. Packaged from the official Linkding Docker image (MIT). After the first start, create your administrator account as described on the app's help page."
+
+[he-il]
+name = "Linkding"
+auth = "__PUBLISHER__"
+descript = "Linkding is a self-hosted bookmark manager for your TerraMaster NAS. Save, tag, search and share links through a fast, minimal interface. Packaged from the official Linkding Docker image (MIT). After the first start, create your administrator account as described on the app's help page."
