@@ -61,7 +61,7 @@ please open an issue in this repository.
 
 Upstream project: https://linkding.link/installation/
 
-## License & attribution
+## Licence & attribution
 
 Linkding is developed by Sascha Ißbrücker and contributors and is licensed
 under the **MIT License**. The full upstream license text is included in
@@ -80,4 +80,4 @@ Privacy policy: this package stores all application data only in its TOS data fo
 
 ## Third-party API disclosure
 
-Third-party API disclosure: this packaging adds no third-party API calls, analytics or telemetry of its own. Any external connections are made by the upstream application itself as part of its own features (such as integrations, notifications or update checks that the user configures or enables), sending only the data needed for those features to the destinations involved; see the upstream documentation linked above for details.
+Third-party API disclosure: bookmark data is not sent to any third-party API by default and there is no telemetry or cloud sync. When you add a bookmark, the server fetches that page's title, description, favicon and preview image directly from the website you bookmarked, so that site sees the request. Your bookmarks, tags and account data stay in the app data folder only.

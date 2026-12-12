@@ -4,6 +4,7 @@ services:
   __APP_ID__:
     image: sissbruecker/linkding:1.47.0
     container_name: __APP_ID__
+    user: "0:0"
     restart: unless-stopped
     volumes:
       - /Volume1/DockerAppData/__APP_ID__/data:/etc/linkding/data
